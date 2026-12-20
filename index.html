@@ -94,6 +94,43 @@
   }
   .story-intro .scroll-down{bottom:16px;}
 }
+
+/* First-screen fit: never depend on centering an oversized headline in a 100vh chapter.
+   On normal desktop heights the complete headline, description and benefit pills remain visible. */
+.story-intro{
+  min-height:100svh;
+  align-items:flex-start;
+  padding-top:clamp(130px,16svh,175px);
+  padding-bottom:78px;
+}
+.story-intro .copy-intro{max-width:min(700px,52vw)}
+.story-intro .copy-intro h1{
+  font-size:clamp(3rem,min(4.15vw,7.4svh),5.15rem);
+  line-height:1.035;
+  letter-spacing:-.054em;
+  margin-bottom:18px;
+}
+.story-intro .copy-intro .eyebrow{margin-bottom:15px}
+.story-intro .copy-intro p{
+  font-size:clamp(1rem,1.23vw,1.17rem);
+  line-height:1.6;
+  margin-bottom:18px;
+}
+@media(max-width:730px){
+  .story-intro{
+    min-height:100svh;
+    align-items:center;
+    padding:96px 26px 66px;
+  }
+  .story-intro .copy-intro{max-width:100%}
+  .story-intro .copy-intro h1{
+    font-size:clamp(2.45rem,min(10vw,7svh),3.6rem);
+    line-height:1.04;
+    margin-bottom:13px;
+  }
+  .story-intro .copy-intro .eyebrow{margin-bottom:10px}
+  .story-intro .copy-intro p{font-size:1rem;line-height:1.5;margin-bottom:14px}
+}
 </style>
 </head>
 <body>
