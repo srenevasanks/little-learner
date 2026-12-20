@@ -10,7 +10,7 @@ This is a prototype of the intended cinematic scroll experience:
 - Scroll-controlled camera transition into four interactive illustrated learning scenes.
 - Scroll backwards to reverse the journey.
 - Mobile layout, reduced-motion fallback, and no automatic audio.
-- Temporary illustrated phone screen is used until actual Little Learner screenshots are provided.
+- Actual Little Learner emulator screenshots and promotional visuals are integrated into the 3D phone and four learning scenes.
 
 ## Capturing actual app screens
 
@@ -28,7 +28,7 @@ Screens: Home (all four square tiles), Letters → English (first A card), Words
 
 No rebuilding or retesting the app, no screenshots of Android desktop/chrome/windows, no review. If the emulator is not running, start the existing emulator and installed APK only.
 
-The prototype automatically loads `screenshots/home.png` into its 3D phone if present. Additional screenshots can later be used for the four scenes. Do not add copyrighted third-party assets.
+The prototype loads `screenshots/home.png` in the main 3D phone, English/Tamil cards in the Letters world, Words, Numbers/Maths, and Explore screenshots in their respective worlds. Promotional images in `assets/` are used as secondary spatial artwork. Missing files fall back to illustration. Do not add copyrighted third-party assets.
 
 ## Publishing
 
