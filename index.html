@@ -95,13 +95,12 @@
   .story-intro .scroll-down{bottom:16px;}
 }
 
-/* First-screen fit: never depend on centering an oversized headline in a 100vh chapter.
-   On normal desktop heights the complete headline, description and benefit pills remain visible. */
+/* Center opening copy with the phone, keeping the complete intro above the fold. */
 .story-intro{
   min-height:100svh;
-  align-items:flex-start;
-  padding-top:clamp(130px,16svh,175px);
-  padding-bottom:78px;
+  align-items:center;
+  padding-top:clamp(110px,12svh,155px);
+  padding-bottom:clamp(66px,8svh,90px);
 }
 .story-intro .copy-intro{max-width:min(700px,52vw)}
 .story-intro .copy-intro h1{
