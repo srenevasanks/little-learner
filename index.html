@@ -90,6 +90,101 @@
  .story-intro .copy-intro .eyebrow{margin-bottom:11px}
  .story-intro .copy-intro p{font-size:1rem;line-height:1.55;margin-bottom:16px}
 }
+
+/* Mobile navigation and chapter alignment: one screen = one chapter.
+   This ensures each navigation target, world graphic and heading share an anchor. */
+.mobile-chapters{display:none}
+@media(max-width:730px){
+  html{scroll-padding-top:0}
+  .masthead{
+    height:76px;padding:0 15px;z-index:100;
+    background:linear-gradient(180deg,#0b1322 0%,#0b1322fa 78%,#0b1322e8 100%);
+  }
+  .masthead > nav{display:none}
+  .mobile-chapters{display:block;position:relative;margin-left:auto;z-index:110}
+  .mobile-chapters summary{
+    display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;
+    border:1px solid #f3d59b78;background:#263248;color:#fff9e9;
+    border-radius:14px;padding:10px 13px;font-weight:800;font-size:.87rem;
+    min-height:44px;
+  }
+  .mobile-chapters summary::-webkit-details-marker{display:none}
+  .mobile-chapters summary span{font-size:18px;line-height:1}
+  .mobile-chapters[open] summary{background:#ffe2b1;color:#19243a}
+  .masthead .mobile-chapters nav{
+    position:absolute;top:calc(100% + 10px);right:0;display:grid;
+    gap:3px;min-width:190px;padding:9px;border-radius:15px;
+    border:1px solid #ffe4be80;background:#17243b;
+    box-shadow:0 18px 42px #050913e0;max-height:70svh;overflow:auto;
+  }
+  .masthead .mobile-chapters nav a{
+    display:block;padding:11px 13px;border-radius:9px;
+    color:#fff9ec;font-size:.89rem;font-weight:750;letter-spacing:0;
+  }
+  .masthead .mobile-chapters nav a:is(:hover,:focus-visible),.masthead .mobile-chapters nav a.current{
+    background:#ffdfa8;color:#18243a;text-shadow:none;
+  }
+  .chapter-rail{display:none}
+  .story,.story-intro,.story-finish{
+    box-sizing:border-box;min-height:100svh;height:auto;
+  }
+  .story:not(.story-finish){
+    padding:93px 25px 64px;
+    align-items:flex-end;
+  }
+  .story .copy{
+    max-width:100%!important;width:100%;margin:0!important;
+    z-index:9;transform:none;
+  }
+  .story .copy h2{
+    font-size:clamp(2.55rem,10vw,3.6rem);
+    line-height:1.05;margin-bottom:14px;letter-spacing:-.055em;
+  }
+  .story .copy p{
+    font-size:clamp(.97rem,3.65vw,1.04rem);
+    max-width:100%;line-height:1.5;margin-bottom:14px;
+  }
+  .story .copy .eyebrow{font-size:.62rem;letter-spacing:.10em;margin-bottom:12px}
+  .story-intro .copy-intro h1{
+    font-size:clamp(2.75rem,10.6vw,4.15rem);
+    line-height:1.02;margin-bottom:14px;
+  }
+  .story-intro .copy-intro p{font-size:1rem;line-height:1.48;margin-bottom:13px}
+  .story-intro .trust-tags{gap:6px}
+  .story-intro .trust-tags span{font-size:.68rem;padding:7px 10px}
+  .scroll-down{display:none}
+  .hero-device{
+    top:28%;width:185px;min-width:185px;max-width:185px;
+  }
+  .showcase-card{
+    top:30%;width:167px;min-width:167px;
+  }
+  .card-mini{width:100px;min-width:100px}
+  .theatre::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(to top,#0b1322 0%,#0b1322ed 14%,#0b1322aa 29%,transparent 58%);
+  }
+  .floating-caption{display:none}
+  .story-finish{
+    padding:110px 25px 56px;
+    align-items:center;justify-content:center;
+  }
+  .finish-layout{grid-template-columns:minmax(0,1fr);gap:22px}
+  .finish-device{max-width:100%;width:min(52vw,205px)}
+  .copy-finish h2{font-size:clamp(2.65rem,10.2vw,3.8rem)}
+  .finish-tags{gap:5px;margin:13px 0}
+  .finish-tags li{padding:7px 9px;font-size:.72rem}
+  .finish-actions{gap:7px}
+  .finish-actions a,.coming-soon{font-size:.82rem;padding:11px 13px}
+  .email-link{margin-top:12px}
+}
+@media(max-width:730px) and (max-height:710px){
+  .story:not(.story-finish){padding-bottom:42px}
+  .hero-device{top:25%;width:152px;min-width:152px;max-width:152px}
+  .showcase-card{width:140px;min-width:140px;top:25%}
+  .story .copy h2{font-size:clamp(2.3rem,9.4vw,3.2rem)}
+  .story-intro .copy-intro h1{font-size:clamp(2.4rem,9.6vw,3.4rem)}
+}
 </style>
 </head>
 <body>
@@ -100,6 +195,17 @@
     <img src="preview/assets/tinyfang-studios-approved.png" alt="TinyFang Studios" width="600" height="154">
   </a>
   <nav aria-label="Explore the app"><a href="#letters">Letters</a><a href="#words">Words</a><a href="#maths">Maths</a><a href="#play">Explore &amp; Play</a><a class="nav-pill" href="#finish">The App <span aria-hidden="true">↗</span></a></nav>
+  <details class="mobile-chapters">
+    <summary aria-label="Open app sections">Explore <span aria-hidden="true">☰</span></summary>
+    <nav aria-label="Mobile learning chapters">
+      <a href="#intro">Home</a>
+      <a href="#letters">Letters</a>
+      <a href="#words">Words</a>
+      <a href="#maths">Maths</a>
+      <a href="#play">Explore &amp; Play</a>
+      <a href="#finish">The App</a>
+    </nav>
+  </details>
 </header>
 <div class="backdrop" aria-hidden="true"><div class="ambient"></div><div class="luminous-dust"></div><div class="horizon"></div></div>
 <div class="theatre" id="theatre" aria-hidden="true">
@@ -175,12 +281,12 @@ let anchors=[];
 const palette=['#ffd39c','#ffcf8c','#ffb7d6','#b1caff','#9fe8cd','#ffd39c'];
 const captions=['Explore the world of Little Learner','Chapter 01 · Letters','Chapter 02 · Words','Chapter 03 · Numbers & Maths','Chapter 04 · Explore & Play','TinyFang Studios · Little Learner'];
 function chapterTarget(el){
- // Sections are taller than the viewport; center each chapter's actual text, not its top edge.
+ const limit=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+ // Mobile sections are one viewport high. Align the world and text at section entry.
+ if(innerWidth<=730)return Math.min(limit,Math.max(0,el.offsetTop));
  const copy=el.querySelector('.copy');
  if(!copy)return Math.max(0,el.offsetTop);
- const visualCenter=innerWidth<=730?.69:.53;
- const y=el.offsetTop+copy.offsetTop+copy.offsetHeight/2-innerHeight*visualCenter;
- const limit=Math.max(0,document.documentElement.scrollHeight-innerHeight);
+ const y=el.offsetTop+copy.offsetTop+copy.offsetHeight/2-innerHeight*.53;
  return Math.min(limit,Math.max(0,y));
 }
 function measure(){
@@ -206,6 +312,9 @@ function draw(p){
  if(nearest!==active){
   active=nearest;
   rail.forEach((a,i)=>a.classList.toggle('active',i===active));
+   document.querySelectorAll('.mobile-chapters nav a').forEach(a=>{
+     a.classList.toggle('current',a.getAttribute('href')==='#'+sections[active]?.id);
+   });
   caption.textContent=captions[active]||captions[0];
  }
  // Shared orbiting physical phone: grow into its glass, disappear into the first world,
@@ -276,6 +385,12 @@ document.querySelectorAll('a[href^="#"]').forEach(link=>{
   if(location.hash!==hash)history.pushState(null,'',hash);
  });
 });
+const mobileMenu=document.querySelector('.mobile-chapters');
+mobileMenu?.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{mobileMenu.open=false}));
+document.addEventListener('click',event=>{
+ if(mobileMenu?.open && !mobileMenu.contains(event.target))mobileMenu.open=false;
+});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mobileMenu?.open)mobileMenu.open=false});
 window.addEventListener('popstate',()=>navigateToChapter(location.hash||'#intro','instant'));
 window.addEventListener('hashchange',()=>navigateToChapter(location.hash||'#intro','instant'));
 window.addEventListener('scroll',requestUpdate,{passive:true});window.addEventListener('resize',measure,{passive:true});
