@@ -314,6 +314,7 @@ function render(t){
  pulse=Math.max(0,pulse-dt*.6);
  rim.color.setHSL(.62-(now*.22),.55,.67);
  renderer.render(scene,camera);
+ if(!window.__littleLearner3dReady){window.__littleLearner3dReady=true;window.dispatchEvent(new CustomEvent("littlelearner:webglready"));}
  requestAnimationFrame(render);
 }
 requestAnimationFrame(render);
