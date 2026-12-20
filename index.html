@@ -1,99 +1,244 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffefb">
-  <meta name="description" content="TinyFang Studios creates playful learning experiences. Explore Little Learner, an offline educational app for young children, and find privacy and support information.">
-  <title>TinyFang Studios | Little Learner</title>
-  <link rel="stylesheet" href="site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1322">
+<meta name="description" content="Step into Little Learner by TinyFang Studios — free, ad-free, offline discovery for little minds.">
+<title>Little Learner | A world of wonder — TinyFang Studios</title>
+<style>
+500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+:root{--ink:#f9f7f4;--sub:#c4cad7;--gold:#ffcf8c;--rose:#ffaecc;--blue:#aabffc;--mint:#9de7cd;--chapter-color:#f9ce94;--scroll:0;--wh:100vh}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}body{margin:0;background:#0b1322;color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #ffd38c;outline-offset:5px;border-radius:6px}.skip{position:absolute;top:-100px;left:16px;z-index:200;padding:12px;background:#fff;color:#111}.skip:focus{top:16px}
+.reading-line{height:3px;position:fixed;inset:0 0 auto;z-index:100;pointer-events:none}.reading-line span{height:100%;display:block;transform:scaleX(0);transform-origin:0;background:linear-gradient(90deg,#f4c880,#ff98bf,#9caeff,#a1e8cb)}
+.masthead{position:fixed;inset:0 0 auto;z-index:80;height:92px;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(24px,5.6vw,110px);background:linear-gradient(180deg,#0b1322c9 0%,#0b132200 100%)}
+.studio-mark{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:850;letter-spacing:.09em;line-height:1.16}.studio-mark img{display:block;width:73px;height:61px;object-fit:contain;filter:drop-shadow(0 5px 13px #0008)}.studio-mark span b{font-weight:500;letter-spacing:.17em}.masthead nav{display:flex;align-items:center;gap:clamp(14px,2.6vw,38px)}.masthead nav a{font-size:12px;font-weight:750;letter-spacing:.02em;color:#e8e9f2;transition:color .2s}.masthead nav a:hover{color:var(--gold)}.masthead nav .nav-pill{color:#1b2636;background:#fff0d7;padding:11px 15px;border-radius:40px;font-weight:800}
+.backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse 90% 65% at 73% 46%,#2c355b 0%,#14213b 44%,#0b1426 84%)}.ambient{position:absolute;inset:-30%;background:radial-gradient(circle at 70% 40%,#f2b27435,transparent 20%),radial-gradient(circle at 47% 59%,#ba97ed24,transparent 32%);filter:blur(32px);transform:rotate(calc(var(--scroll)*90deg))}.luminous-dust{position:absolute;inset:0;opacity:.26;background-image:radial-gradient(#ffe4be 1px,transparent 1px),radial-gradient(#dfe8ff 1px,transparent 1px);background-size:170px 160px, 230px 215px;background-position:18px 40px,140px 80px;transform:translateY(calc(var(--scroll)*-190px))}.horizon{position:absolute;bottom:-27vh;left:15%;width:80%;height:65vh;border-radius:50%;background:radial-gradient(ellipse,#c6bbff22,transparent 70%);filter:blur(35px)}
+.theatre{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden;perspective:1100px;perspective-origin:50% 47%;transform-style:preserve-3d}.scene-clouds{position:absolute;inset:0;transform-style:preserve-3d}.cloud{position:absolute;display:block;border-radius:50%;filter:blur(70px);opacity:.25;will-change:transform}.cloud-1{width:30vw;height:30vw;left:40%;top:5%;background:#ffba7c}.cloud-2{width:35vw;height:35vw;right:-8%;bottom:0;background:#989ef1}.cloud-3{width:23vw;height:23vw;left:4%;bottom:6%;background:#f09cc3}
+.portal-frame{position:absolute;left:50%;top:50%;width:710px;height:710px;transform:translate3d(-50%,-50%,0) scale(.72);opacity:.4;transform-style:preserve-3d;will-change:transform,opacity}.portal-arc{border:2px solid #f7daac80;border-radius:50%;position:absolute;inset:5%;box-shadow:0 0 37px #ffd4ad28,inset 0 0 35px #ffe3a02c}.arc-b{inset:15%;transform:rotateX(76deg) rotateY(25deg);border-color:#ffd9d7bd}.arc-c{inset:8%;transform:rotateY(77deg) rotateZ(30deg);border-color:#a5d9f2a3}
+.hero-device{position:absolute;top:50%;left:50%;width:min(25vw,310px);min-width:232px;aspect-ratio:0.461;transform-style:preserve-3d;transform:translate3d(12vw,-45%,0) rotateY(-25deg) rotateX(3deg) rotateZ(-5deg);will-change:transform,opacity;background:linear-gradient(125deg,#82909d,#182136 23%,#26354a 76%,#8c97a7);border:7px solid #7f8c9c;border-radius:47px;box-shadow:24px 29px 75px #060b17a8,0 0 2px 2px #d3e9ff40,inset 0 0 7px #9ca3be70;padding:8px;overflow:hidden}.device-reflection{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(122deg,#ffffff33 0%,#ffffff06 22%,transparent 35%,transparent 78%,#ffffff17 100%);border-radius:39px}.device-face{position:relative;overflow:hidden;width:100%;height:100%;background:#fff;border-radius:33px}.device-face img{width:100%;height:100%;object-fit:contain;display:block;background:#f7f8fc}.device-camera{position:absolute;z-index:4;top:0;left:36%;width:28%;height:12px;background:#1d273b;border-radius:0 0 13px 13px}.device-homebar{position:absolute;z-index:4;bottom:5px;left:33%;width:34%;height:4px;background:#68758a;border-radius:8px}.device-side{position:absolute;right:-6px;top:17%;height:12%;width:5px;background:#a9b1c4;border-radius:2px}
+.constellation{position:absolute;inset:0;transform-style:preserve-3d;opacity:0;visibility:hidden;will-change:opacity,transform;perspective:1150px;perspective-origin:60% 45%;pointer-events:none}.world-halo{position:absolute;left:50%;top:50%;width:min(63vw,930px);height:min(63vw,930px);border:2px solid #ffffff32;border-radius:50%;transform:translate(-50%,-50%) rotateX(65deg);filter:drop-shadow(0 0 18px #ffdec54b)}.halo-gold{border-color:#ffd9985b;box-shadow:0 0 100px #ffcc7132}.halo-rose{border-color:#ffb7d383;box-shadow:0 0 110px #ff98cb29}.halo-blue{border-color:#9fbbff5c;box-shadow:0 0 90px #91b5ff35}.halo-mint{border-color:#9eeacb7c;box-shadow:0 0 90px #8bedbd36}
+.showcase-card{position:absolute;top:50%;left:50%;width:min(19.5vw,264px);min-width:196px;aspect-ratio:0.46;transform:translate3d(6vw,-50%,100px) rotateY(-10deg);border:7px solid #e7f0f6;border-radius:33px;overflow:hidden;background:#fbfcff;box-shadow:23px 27px 73px #050815a4,0 0 35px #fff5d545;will-change:transform}.showcase-card img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}.card-mini{width:min(11vw,150px);min-width:115px;border-width:5px;border-radius:22px;box-shadow:9px 17px 40px #0008;opacity:.8}.card-tamil{transform:translate3d(23vw,-15%,0) rotateY(-28deg) rotateZ(8deg)}.card-numbers{transform:translate3d(23vw,-19%,0) rotateY(-28deg) rotateZ(7deg)}
+.letter-glyph{position:absolute;display:grid;place-items:center;font-weight:900;font-family:Outfit,system-ui,sans-serif;font-size:clamp(4rem,9vw,9rem);line-height:1;color:#fff8e5;text-shadow:0 4px 0 #d2a978,0 8px 0 #96674e,0 15px 25px #110f338c;transform-style:preserve-3d}.glyph-a{left:29%;top:20%;color:#ffe2a7;transform:rotate(-17deg)}.glyph-tamil{left:13%;top:51%;color:#f6afc8;transform:rotate(13deg);font-size:clamp(3rem,6vw,7rem)}.glyph-hindi{right:8%;top:13%;color:#b3f0d4;transform:rotate(12deg);font-size:clamp(3rem,5vw,6.5rem)}.glyph-telugu{left:55%;bottom:5%;color:#b4bdff;transform:rotate(-12deg);font-size:clamp(3rem,5.6vw,6rem)}.scene-icon.diamond{width:28px;height:28px;background:#ffd4b0;transform:rotate(45deg);position:absolute;top:17%;right:27%;box-shadow:0 0 40px #ffd5ae}
+.fruit{position:absolute;filter:drop-shadow(10px 19px 23px #0007)}.fruit-apple{width:185px;height:185px;top:23%;left:24%;border-radius:48% 50% 45% 50%;background:radial-gradient(circle at 25% 24%,#ffe0ae 0%,#fba1a1 17%,#f04e69 50%,#972a54 88%);transform:rotate(-15deg);box-shadow:inset -19px -24px 25px #64163566}.fruit-leaf{position:absolute;right:28%;top:-22%;width:57px;height:37px;border-radius:100% 0 100% 0;background:linear-gradient(120deg,#c0f7ab,#57ad68);transform:rotate(-25deg);box-shadow:inset -8px -4px 8px #275f3f52}.fruit-orange{width:107px;height:107px;right:8%;top:17%;border-radius:50%;background:radial-gradient(circle at 22% 22%,#ffedb5,#f9c762 42%,#d9802d 90%)}.fruit-berry{width:70px;height:70px;left:18%;bottom:21%;border-radius:50%;background:radial-gradient(circle at 25% 20%,#ffd2e1,#b957a8 40%,#602964)}.orbit-dash{position:absolute;top:10%;left:10%;width:62%;aspect-ratio:1;border:2px dashed #f1add65e;border-radius:50%;transform:rotateY(61deg) rotateX(30deg)}.orbit-two{top:20%;left:16%;width:71%;border-color:#fff0bd52;transform:rotateX(65deg) rotateZ(20deg)}
+.number-cube{position:absolute;display:grid;place-items:center;width:130px;height:130px;border-radius:24px;font-family:Outfit,system-ui,sans-serif;font-size:100px;font-weight:850;color:#27354c;box-shadow:13px 16px 0 #24305279,18px 29px 42px #0007,inset -12px -13px 26px #0000000d;transform:rotateY(-20deg) rotateX(12deg);text-shadow:1px 2px #fff5}.cube-one{left:20%;top:18%;background:#b9c5ff;transform:rotate(-19deg)}.cube-add{left:45%;top:9%;width:92px;height:92px;font-size:68px;background:#ffe4a6;transform:rotate(16deg)}.cube-two{right:7%;top:22%;background:#f3bad0;transform:rotate(11deg)}.cube-three{left:19%;bottom:15%;background:#bcebd7;transform:rotate(-12deg)}
+.play-ring{position:absolute;width:37vw;height:37vw;max-width:610px;max-height:610px;left:50%;top:50%;border:13px solid #fdc2e6a8;border-radius:50%;transform:translate(-50%,-50%) rotateX(65deg);box-shadow:0 0 44px #f3a7e17a}.ring-two{width:27vw;height:27vw;border-color:#b3f7c5b3;transform:translate(-50%,-50%) rotateY(64deg) rotateZ(26deg)}.play-shape{position:absolute;filter:drop-shadow(8px 13px 9px #030e2173)}.shape-star{left:23%;top:15%;font-size:145px;line-height:1;color:#ffe2a1;text-shadow:0 6px #e7a954}.shape-circle{right:9%;top:24%;width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 22% 20%,#e9ffdb,#72c9a8 56%,#2d8977)}.shape-triangle{left:18%;bottom:16%;width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:125px solid #b2bbfb;transform:rotate(24deg)}.shape-diamond{right:23%;bottom:8%;width:95px;height:95px;border-radius:14px;background:linear-gradient(135deg,#ffb8da,#f076ab);transform:rotate(32deg)}
+.floating-caption{position:absolute;bottom:5vh;right:5vw;font-size:.68rem;font-weight:850;letter-spacing:.18em;text-transform:uppercase;color:#c0cbe0;opacity:.68}
+#journey{position:relative;z-index:6}.story{min-height:154vh;position:relative;display:flex;align-items:center;padding:112px clamp(32px,7vw,130px);pointer-events:none}.copy{max-width:560px;position:relative;z-index:7;filter:drop-shadow(0 3px 15px #07101ebf);pointer-events:auto;transition:opacity .14s linear,transform .14s linear}.copy-intro{max-width:700px;transform:translateY(0)}.copy-left{margin-right:auto}.copy-right{margin-left:auto;max-width:515px}.eyebrow{color:#f6cc96;font-size:.77rem;letter-spacing:.18em;font-weight:850;display:flex;align-items:center;gap:11px;margin-bottom:22px}.eyebrow-dot{width:9px;height:9px;border-radius:50%;background:#ffcb83;box-shadow:0 0 15px #ffc884}.eyebrow-rule{width:35px;height:1px;background:#e2c79e}.copy h1,.copy h2{font-family:Outfit,system-ui,sans-serif;font-weight:850;letter-spacing:-.064em;line-height:1.04;text-wrap:balance;margin:0 0 25px}.copy h1{font-size:clamp(3.5rem,5.9vw,7.2rem)}.copy h2{font-size:clamp(3.8rem,6vw,7.0rem)}.copy h1 i,.copy h2 i{font-style:normal;color:var(--chapter-color);filter:drop-shadow(0 0 16px #fbc7ab30)}.copy p{color:#e1e7f2;font-size:clamp(1rem,1.48vw,1.24rem);line-height:1.78;max-width:455px;margin:0 0 29px}.copy p b{color:#fff}.trust-tags,.finish-tags{display:flex;gap:9px;flex-wrap:wrap}.trust-tags span{border:1px solid #ffd5a663;border-radius:50px;padding:10px 14px;font-size:.78rem;font-weight:750;background:#ffffff15;backdrop-filter:blur(11px)}.detail{font-size:.75rem;letter-spacing:.22em;font-weight:900;color:#e4d7c9}.detail span{color:#f5bc7d;padding:0 10px}.scroll-down{position:absolute;bottom:12vh;left:clamp(32px,7vw,130px);display:flex;align-items:center;gap:22px;font-size:.71rem;font-weight:850;letter-spacing:.21em;color:#dfdee0}.scroll-down span{display:block;font-size:1.5rem;animation:bob 1.5s infinite alternate}@keyframes bob{to{transform:translateY(10px)}}
+.story-finish{min-height:155vh;text-align:center;justify-content:center}.copy-finish{max-width:850px}.copy-finish p{margin-left:auto;margin-right:auto}.finish-tags{justify-content:center;margin:32px 0 25px}.finish-tags span{border:1px solid #ffdead70;color:#ffdcad;padding:9px 14px;border-radius:30px;font-size:.73rem;letter-spacing:.14em;font-weight:850}.finish-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:26px}.coming-soon{background:#fde5be;color:#293349;padding:14px 22px;border-radius:50px;font-weight:850;font-size:.91rem}.policy-link{background:#ffffff1b;color:#f4f7ff;border:1px solid #ffffff57;padding:14px 20px;border-radius:50px;font-size:.91rem;font-weight:750}.email-link{display:inline-block;color:#ccd8ea;font-size:.82rem;text-decoration:underline;text-underline-offset:4px;margin-top:32px}.chapter-rail{position:fixed;z-index:22;right:28px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:17px}.chapter-rail a{display:block;width:9px;height:9px;border-radius:50%;background:#ffffff4a;outline:1px solid #fff4;outline-offset:2px;transition:background .2s,transform .2s}.chapter-rail a.active{background:#ffe0ad;transform:scale(1.35);box-shadow:0 0 16px #ffd28b}.foot{position:relative;z-index:12;background:#070e18;border-top:1px solid #fff2;padding:34px clamp(25px,7vw,130px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;color:#b1b9c5;font-size:.8rem}.footlinks{display:flex;gap:21px}.footlinks a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){.masthead nav>a:not(.nav-pill){display:none}.story{padding-right:40px}.copy-right{margin-left:auto}.hero-device{width:270px}.showcase-card{width:225px}.card-mini{width:125px}}
+@media(max-width:730px){.masthead{height:77px;padding:0 19px}.masthead nav a.nav-pill{font-size:10px;padding:9px 12px}.studio-mark img{width:50px;height:46px}.studio-mark{font-size:10px}.story{min-height:135svh;padding:96px 26px 50px;align-items:flex-end}.story-intro{min-height:149svh}.story-finish{min-height:150svh}.copy{max-width:100%!important;margin:0!important}.copy h1{font-size:clamp(3.05rem,11.7vw,5.0rem)}.copy h2{font-size:clamp(3rem,11.7vw,4.8rem)}.copy p{font-size:1.02rem;max-width:340px}.eyebrow{font-size:.61rem;letter-spacing:.13em}.trust-tags span{padding:8px 9px;font-size:.68rem}.scroll-down{left:26px;bottom:4vh}.hero-device{width:215px;min-width:215px;border-width:5px;border-radius:36px;padding:5px;top:37%;left:50%}.device-face{border-radius:27px}.portal-frame{width:540px;height:540px}.showcase-card{top:33%;width:185px;min-width:185px;border-radius:26px;border-width:5px}.card-mini{min-width:105px;width:105px;border-width:4px;border-radius:15px}.letter-glyph{font-size:6rem}.glyph-a{left:19%;top:8%}.glyph-tamil{top:40%;left:7%;font-size:4rem}.glyph-hindi{top:10%;right:5%}.glyph-telugu{bottom:32%;left:65%;font-size:3.5rem}.fruit-apple{width:125px;height:125px;top:12%;left:16%}.fruit-orange{width:80px;height:80px;top:10%}.fruit-berry{bottom:53%;left:8%}.number-cube{width:86px;height:86px;font-size:62px;border-radius:16px}.cube-add{width:68px;height:68px;font-size:48px}.cube-one{left:9%;top:8%}.cube-two{right:5%;top:10%}.cube-three{left:10%;bottom:45%}.shape-star{font-size:100px;left:14%;top:9%}.shape-circle{width:90px;height:90px;top:8%}.shape-triangle{left:12%;bottom:47%;border-left-width:47px;border-right-width:47px;border-bottom-width:86px}.shape-diamond{bottom:44%;right:10%;width:66px;height:66px}.world-halo{width:125vw;height:125vw;top:32%}.play-ring{width:85vw;height:85vw;top:32%}.ring-two{width:72vw;height:72vw}.chapter-rail{right:10px;gap:16px}.floating-caption{bottom:48%;right:5%;font-size:.5rem}.story-finish{text-align:left;justify-content:flex-start}.finish-tags,.finish-actions{justify-content:flex-start}.copy-finish p{margin-left:0}.foot{font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-down span{animation:none}.cloud{filter:none}.copy{transition:none}}
+
+
+/* Keep chapter copy readable while the fixed theatre moves behind it. */
+.masthead{background:linear-gradient(180deg,#0b1322 0%,#0b1322f0 76%,#0b132200 100%)}
+.studio-mark{display:block;flex:none;padding:4px;background:#faf6f2;border-radius:9px}
+.studio-mark img{width:clamp(160px,18vw,245px);height:auto;filter:none;border-radius:5px}
+.masthead nav a{color:#f4f6fd}
+.masthead nav .nav-pill:hover{color:#172134;background:#ffe1ac}
+.copy{isolation:isolate;color:#fafbff;filter:none}
+.copy:not(.copy-finish)::before{content:"";position:absolute;inset:-24px -28px;z-index:-1;background:radial-gradient(ellipse at 44% 49%,#0b1322 34%,#0b1322eb 65%,#0b132200 100%);pointer-events:none}
+.copy p,.email-link{color:#e9eef8}
+.trust-tags span,.policy-link{background:#202b43;color:#f5f7ff}
+.floating-caption{opacity:1;color:#e5edfc;background:#0b1322;padding:8px 11px;border-radius:6px}
+.foot,.foot a{color:#e9eef8}
+
+/* The closing phone is in its own layout track, beyond the orbital theatre. */
+.story-finish{min-height:calc(100svh - 56px);padding:112px clamp(26px,7vw,130px) 66px;align-items:center;text-align:left;justify-content:center;background:radial-gradient(ellipse at 81% 47%,#2d355c 0%,#17243f 36%,#0b1322 72%)}
+.finish-layout{width:min(100%,1220px);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(35px,7vw,110px)}
+.copy-finish{min-width:0;max-width:600px}
+.copy-finish h2{font-size:clamp(3rem,6.4vw,6.4rem);line-height:1.01}
+.copy-finish h2 i{display:block;color:#ffd39c}
+.copy-finish p{margin-inline:0;max-width:30rem}
+.finish-tags{justify-content:flex-start;list-style:none;padding:0;margin:24px 0;gap:9px}
+.finish-tags li{border:1px solid #ffdead70;color:#ffe5c0;background:#232c43;padding:8px 13px;border-radius:30px;font-size:.83rem;font-weight:750}
+.finish-actions{justify-content:flex-start;gap:10px}
+.coming-soon{border:0;font:inherit;font-size:.91rem;font-weight:800}
+.email-link{overflow-wrap:anywhere;margin-top:23px}
+.finish-visual{position:relative;display:grid;place-items:center;min-width:0;margin:0;padding:18px 0;perspective:1000px}
+.finish-visual::before{content:"";position:absolute;inset:5% -5%;background:radial-gradient(ellipse,#a1a7ef40,transparent 69%);pointer-events:none}
+.finish-device{position:relative;top:auto;left:auto;width:min(100%,298px,44svh);min-width:0;aspect-ratio:9/17;border-radius:36px;transform:rotateY(var(--finish-yaw,-12deg)) rotateX(3deg) rotateZ(3deg);margin:0}
+.finish-device .device-face{border-radius:24px}
+@media(max-width:730px){
+ .masthead{padding:0 14px}
+ .studio-mark img{width:clamp(120px,40vw,165px)}
+ .story-finish{padding:104px 24px 54px}
+ .finish-layout{grid-template-columns:minmax(0,1fr);gap:22px}
+ .copy-finish h2{font-size:clamp(2.8rem,11vw,4.5rem)}
+ .finish-device{width:min(65vw,240px);max-width:100%}
+ .copy:not(.copy-finish)::before{inset:-14px -20px}
+}
+@media(prefers-reduced-motion:reduce){.finish-device{transform:none}}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="wordmark" href="./" aria-label="TinyFang Studios homepage"><span class="brand-mark" aria-hidden="true">TF</span> TinyFang Studios</a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="#apps">Our App</a><a href="#about">About Us</a><a href="#support">Support</a><a href="privacy/">Privacy Policy</a>
-    </nav>
-  </div>
+<a class="skip" href="#intro">Skip to content</a>
+<div class="reading-line" aria-hidden="true"><span id="progress-line"></span></div>
+<header class="masthead">
+  <a class="studio-mark" href="./" aria-label="TinyFang Studios homepage">
+    <img src="preview/assets/tinyfang-studios-approved.png" alt="TinyFang Studios" width="600" height="154">
+  </a>
+  <nav aria-label="Explore the app"><a href="#letters">Letters</a><a href="#words">Words</a><a href="#maths">Maths</a><a href="#play">Explore &amp; Play</a><a class="nav-pill" href="#finish">The App <span aria-hidden="true">↗</span></a></nav>
 </header>
-<main id="main">
-  <section class="hero">
-    <div class="shell hero-grid">
-      <div>
-        <p class="eyebrow">Welcome to TinyFang Studios</p>
-        <h1>Small discoveries.<br><em>Big beginnings.</em></h1>
-        <p class="lead">Thoughtful, playful experiences that help little minds explore letters, words, numbers and the world around them.</p>
-        <div class="ctas">
-          <a class="btn btn-primary" href="#apps">Meet Little Learner <span aria-hidden="true">↗</span></a>
-          <a class="btn btn-outline" href="#support">Get in touch</a>
+<div class="backdrop" aria-hidden="true"><div class="ambient"></div><div class="luminous-dust"></div><div class="horizon"></div></div>
+<div class="theatre" id="theatre" aria-hidden="true">
+  <div class="scene-clouds"><i class="cloud cloud-1"></i><i class="cloud cloud-2"></i><i class="cloud cloud-3"></i></div>
+  <div class="portal-frame" id="portal"><div class="portal-arc arc-a"></div><div class="portal-arc arc-b"></div><div class="portal-arc arc-c"></div></div>
+  <div class="hero-device" id="hero-device"><div class="device-reflection"></div><div class="device-face"><div class="device-camera"></div><img src="preview/screenshots/home.png" alt="" width="1080" height="1920"><div class="device-homebar"></div></div><div class="device-side"></div></div>
+  <div class="constellation world-letters" id="world-letters">
+    <div class="world-halo halo-gold"></div><div class="letter-glyph glyph-a">A</div><div class="letter-glyph glyph-tamil">அ</div><div class="letter-glyph glyph-hindi">अ</div><div class="letter-glyph glyph-telugu">ఆ</div>
+    <div class="showcase-card card-letters"><img src="preview/screenshots/letters_english.png" alt="" width="1080" height="1920"></div><div class="showcase-card card-mini card-tamil"><img src="preview/screenshots/letters_tamil.png" alt="" width="1080" height="1920"></div>
+    <div class="scene-icon diamond"></div>
+  </div>
+  <div class="constellation world-words" id="world-words">
+    <div class="world-halo halo-rose"></div><div class="fruit fruit-apple"><span class="fruit-leaf"></span></div><div class="fruit fruit-orange"></div><div class="fruit fruit-berry"></div>
+    <div class="showcase-card card-words"><img src="preview/screenshots/words.png" alt="" width="1080" height="1920"></div><div class="orbit-dash orbit-one"></div><div class="orbit-dash orbit-two"></div>
+  </div>
+  <div class="constellation world-maths" id="world-maths">
+    <div class="world-halo halo-blue"></div><div class="number-cube cube-one"><span>1</span></div><div class="number-cube cube-add"><span>+</span></div><div class="number-cube cube-two"><span>2</span></div><div class="number-cube cube-three"><span>3</span></div>
+    <div class="showcase-card card-maths"><img src="preview/screenshots/maths.png" alt="" width="1080" height="1920"></div><div class="showcase-card card-mini card-numbers"><img src="preview/screenshots/numbers.png" alt="" width="1080" height="1920"></div>
+  </div>
+  <div class="constellation world-play" id="world-play">
+    <div class="world-halo halo-mint"></div><div class="play-ring ring-one"></div><div class="play-ring ring-two"></div><div class="play-shape shape-star">★</div><div class="play-shape shape-circle"></div><div class="play-shape shape-triangle"></div><div class="play-shape shape-diamond"></div>
+    <div class="showcase-card card-play"><img src="preview/screenshots/explore.png" alt="" width="1080" height="1920"></div>
+  </div>
+  <div class="floating-caption" id="floating-caption">Little Learner · Explore the app</div>
+</div>
+<aside class="chapter-rail" aria-label="Journey chapters"><a href="#intro" aria-label="Introduction" class="active"></a><a href="#letters" aria-label="Letters"></a><a href="#words" aria-label="Words"></a><a href="#maths" aria-label="Maths"></a><a href="#play" aria-label="Explore and Play"></a><a href="#finish" aria-label="Finale"></a></aside>
+<main id="journey">
+  <section class="story story-intro" id="intro" data-index="0"><div class="copy copy-intro"><span class="eyebrow"><span class="eyebrow-dot"></span> A WORLD OF LITTLE DISCOVERIES</span><h1>Curiosity<br>looks <i>good</i><br>on little minds.</h1><p>Meet <b>Little Learner</b>. One playful app. A whole world of firsts.</p><div class="trust-tags"><span>✦ Free to download</span><span>✦ No ads</span><span>✦ Works offline</span></div></div><div class="scroll-down">SCROLL TO ENTER <span>↓</span></div></section>
+  <section class="story story-letters" id="letters" data-index="1"><div class="copy copy-left"><span class="eyebrow">CHAPTER 01 <span class="eyebrow-rule"></span> THE FIRST SPARK</span><h2>Every letter<br>opens a <i>door.</i></h2><p>English and 22 Indian languages become colorful, spoken discoveries.</p><span class="detail">01 / 04 <span>·</span> LETTERS</span></div></section>
+  <section class="story story-words" id="words" data-index="2"><div class="copy copy-right"><span class="eyebrow">CHAPTER 02 <span class="eyebrow-rule"></span> THINGS COME ALIVE</span><h2>Words turn<br>into <i>wonder.</i></h2><p>Animals, fruits, colors, nature and the everyday things little eyes love to find.</p><span class="detail">02 / 04 <span>·</span> WORDS</span></div></section>
+  <section class="story story-maths" id="maths" data-index="3"><div class="copy copy-left"><span class="eyebrow">CHAPTER 03 <span class="eyebrow-rule"></span> LITTLE BIG THINKERS</span><h2>Count the<br><i>possibilities.</i></h2><p>From a very first number to a clever little equation. Maths made friendly.</p><span class="detail">03 / 04 <span>·</span> NUMBERS &amp; MATHS</span></div></section>
+  <section class="story story-play" id="play" data-index="4"><div class="copy copy-right"><span class="eyebrow">CHAPTER 04 <span class="eyebrow-rule"></span> FOLLOW YOUR CURIOSITY</span><h2>Try it.<br>Find it. <i>Play.</i></h2><p>Shapes, matching, patterns and playful challenges reward every little discovery.</p><span class="detail">04 / 04 <span>·</span> EXPLORE &amp; PLAY</span></div></section>
+  <section class="story story-finish" id="finish" data-index="5" aria-labelledby="finish-title">
+    <div class="finish-layout">
+      <div class="copy copy-finish">
+        <h2 id="finish-title">Big learning. <i>Little hands.</i></h2>
+        <p>A free, ad-free, offline educational app for curious young minds.</p>
+        <ul class="finish-tags" aria-label="Little Learner highlights">
+          <li>23 Languages</li><li>No Ads</li><li>Free to Download</li><li>Offline Learning</li>
+        </ul>
+        <div class="finish-actions">
+          <button class="coming-soon" type="button" disabled>Coming to Google Play</button>
+          <a href="privacy/" class="policy-link">Privacy Policy</a>
         </div>
-        <div class="statrow" aria-label="Little Learner highlights">
-          <div class="stat"><strong>23 languages</strong>Letter learning</div>
-          <div class="stat"><strong>Offline</strong>Learning content</div>
-          <div class="stat"><strong>Made for kids</strong>Playful discovery</div>
+        <a class="email-link" href="mailto:tinyfangstudios.support@gmail.com">tinyfangstudios.support@gmail.com</a>
+      </div>
+      <figure class="finish-visual">
+        <div class="hero-device finish-device">
+          <div class="device-reflection"></div>
+          <div class="device-face"><img src="preview/screenshots/home.png" width="1080" height="1920" alt="Little Learner home screen with Letters, Words, Maths and Explore &amp; Play"></div>
         </div>
-      </div>
-      <div class="showcase" role="img" aria-label="Illustration of four colorful learning tiles for Letters, Words, Maths, and Explore and Play">
-        <div class="preview">
-          <div class="preview-top">A world to explore</div>
-          <div class="tile-grid" aria-hidden="true">
-            <div class="tile a"><span class="symbol">A அ</span><span>Letters</span></div>
-            <div class="tile b"><span class="symbol">🍎</span><span>Words</span></div>
-            <div class="tile c"><span class="symbol">1+2</span><span>Maths</span></div>
-            <div class="tile d"><span class="symbol">★ ●</span><span>Explore &amp; Play</span></div>
-          </div>
-        </div>
-        <span class="star" aria-hidden="true">✦</span>
-      </div>
-    </div>
-  </section>
-  <section class="section section-alt" id="apps" aria-labelledby="apps-title">
-    <div class="shell">
-      <div class="section-head">
-        <p class="eyebrow">Our app</p>
-        <h2 id="apps-title">Meet Little Learner</h2>
-        <p class="section-intro">An offline Android learning app for young children, filled with colorful illustrations, spoken lessons and simple activities designed for little hands.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature"><div class="feature-icon" aria-hidden="true">Aa</div><h3>Letters</h3><p>Discover English and 22 Indian languages with letters, words, illustrations and narration.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">🍐</div><h3>Words</h3><p>Explore everyday things, animals, nature and more through illustrated English vocabulary cards.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">1+</div><h3>Maths</h3><p>Build early number confidence with counting and simple, child-friendly maths activities.</p></article>
-        <article class="feature"><div class="feature-icon" aria-hidden="true">◈</div><h3>Explore &amp; Play</h3><p>Practice shapes, colors, matching, patterns and other playful learning activities.</p></article>
-      </div>
-      <p class="note"><strong>Google Play:</strong> Little Learner is being prepared for release. A download link will be added after publication.</p>
-    </div>
-  </section>
-  <section class="section" id="about" aria-labelledby="about-title">
-    <div class="shell about-grid">
-      <div class="about-illustration" aria-hidden="true"><div class="sun">✦</div><p>Made with curiosity.<br>Built for discovery.</p></div>
-      <div class="about-text">
-        <p class="eyebrow">About us</p>
-        <h2 id="about-title">Hello from TinyFang Studios.</h2>
-        <p>We make imaginative, approachable digital experiences. Little Learner is our children's learning app, designed to turn everyday discoveries into moments of curiosity and confidence.</p>
-        <p>Our focus is simple: clear visuals, welcoming interactions and content that children can enjoy at their own pace.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section section-alt" id="support" aria-labelledby="support-title">
-    <div class="shell">
-      <div class="support-card">
-        <div>
-          <p class="eyebrow">Support</p>
-          <h2 id="support-title">Need a hand?</h2>
-          <p>Questions, feedback or help with Little Learner? Write to TinyFang Studios.</p>
-        </div>
-        <a class="btn" href="mailto:tinyfangstudios.support@gmail.com?subject=Little%20Learner%20Support">Email our support team <span aria-hidden="true">↗</span></a>
-      </div>
+      </figure>
     </div>
   </section>
 </main>
-<footer class="site-footer">
-  <div class="shell footer-flex">
-    <span>© 2026 TinyFang Studios. All rights reserved.</span>
-    <div class="footer-links"><a href="privacy/">Little Learner Privacy Policy</a><a href="mailto:tinyfangstudios.support@gmail.com">Contact Support</a><a href="#main">Back to top</a></div>
-  </div>
-</footer>
+<footer class="foot"><div>© 2026 TinyFang Studios</div><div class="footlinks"><a href="./">Company website</a><a href="privacy/">Privacy policy</a><a href="mailto:tinyfangstudios.support@gmail.com">Support</a></div><span>Interactive Little Learner preview</span></footer>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const smooth=t=>{t=clamp(t);return t*t*(3-2*t)};
+const mix=(a,b,t)=>a+(b-a)*t;
+const angle=(start,end,p)=>mix(start,end,smooth(p));
+const sections=[...document.querySelectorAll('.story')];
+const worlds=['world-letters','world-words','world-maths','world-play'].map($);
+const phone=$('hero-device'),portal=$('portal'),caption=$('floating-caption'),progressBar=$('progress-line');
+const rail=[...document.querySelectorAll('.chapter-rail a')];
+const root=document.documentElement;
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let targetStage=0,stage=0,active=-1,raf=0,scroll=window.scrollY;
+let anchors=[];
+const palette=['#ffd39c','#ffcf8c','#ffb7d6','#b1caff','#9fe8cd','#ffd39c'];
+const captions=['Explore the world of Little Learner','Chapter 01 · Letters','Chapter 02 · Words','Chapter 03 · Numbers & Maths','Chapter 04 · Explore & Play','TinyFang Studios · Little Learner'];
+function measure(){
+ anchors=sections.map((el,i)=>i===0?0:Math.max(0,el.offsetTop+el.offsetHeight*.50-innerHeight*.54));
+ anchors[anchors.length-1]=Math.max(anchors[anchors.length-1],document.documentElement.scrollHeight-innerHeight);
+ requestUpdate();
+}
+function findStage(y){
+ if(y<=0)return 0;
+ for(let i=0;i<anchors.length-1;i++)if(y<=anchors[i+1]){
+   const length=Math.max(1,anchors[i+1]-anchors[i]);return i+smooth((y-anchors[i])/length);
+ }
+ return 5;
+}
+function requestUpdate(){scroll=window.scrollY;targetStage=findStage(scroll);if(!raf)raf=requestAnimationFrame(tick)}
+const visibility=(p,center,radius)=>smooth((p-center+radius)/(.30*radius))*(1-smooth((p-center)/(.30*radius)));
+function draw(p){
+ const n=Math.floor(p),local=p-n;
+ const scrollPortion=clamp(scroll/Math.max(1,document.documentElement.scrollHeight-innerHeight));
+ progressBar.style.transform=`scaleX(${scrollPortion})`;
+ root.style.setProperty('--scroll',scrollPortion.toFixed(4));
+ root.style.setProperty('--chapter-color',palette[Math.round(p)]||palette[0]);
+ const nearest=Math.round(p);
+ if(nearest!==active){
+  active=nearest;
+  rail.forEach((a,i)=>a.classList.toggle('active',i===active));
+  caption.textContent=captions[active]||captions[0];
+ }
+ // Shared orbiting physical phone: grow into its glass, disappear into the first world,
+ // then retreat from the screen to reveal the full app again.
+ const entry=clamp(p),returning=clamp(p-4);
+ const into=smooth(entry);
+ const out=smooth(returning);
+ const phoneIn=1-smooth((p-.33)/.55);
+ const phoneOut=smooth((p-4.1)/.65)*(1-smooth((p-4.58)/.34));
+ root.style.setProperty('--finish-yaw', `${mix(-16, -7, out)}deg`);
+ const phoneOpacity=clamp(Math.max(phoneIn,phoneOut));
+ let phoneX=angle(20,0,into),phoneY=angle(-12,-42,into),phoneZ=angle(-25,23,into),phoneR=angle(-4,4,into);
+ let phoneScale=mix(1,2.6,smooth((p-.14)/.66));
+ if(p>4){phoneX=mix(0,18,out);phoneY=mix(0,-18,out);phoneZ=mix(0,-13,out);phoneScale=mix(2.4,1.04,out)}
+ const sz=Math.min(window.innerWidth,1100);
+ const mobile=window.innerWidth<730;
+ // Keep the phone's center offset toward the clear half of the screen on desktop.
+ phone.style.transform=`translate3d(calc(-50% + ${mobile?0:phoneX}vw),-50%,${phoneZ}px) rotateY(${phoneY}deg) rotateX(${phoneR*1.5}deg) rotateZ(${angle(-7,3,into)}deg) scale(${phoneScale})`;
+ phone.style.opacity=phoneOpacity.toFixed(4);
+ phone.style.visibility=phoneOpacity<.002?'hidden':'visible';
+ // Portal creates the sensation of passing the camera through the phone glass.
+ const portalPulse=Math.max(0,1-Math.abs(p-.83)/.6) + Math.max(0,1-Math.abs(p-4.22)/.45)*.65;
+ portal.style.opacity=clamp(.08+portalPulse*.85).toFixed(3);
+ portal.style.transform=`translate3d(-50%,-50%,0) rotateZ(${p*38}deg) rotateY(${p*12}deg) scale(${.68+portalPulse*1.6})`;
+ for(let i=0;i<worlds.length;i++){
+   const g=worlds[i],c=i+1,dist=Math.abs(p-c);
+   // Each world exists from halfway before its chapter to halfway after it.
+   const weight=smooth((p-(c-.77))/.47)*(1-smooth((p-(c+.22))/.51));
+   g.style.opacity=weight.toFixed(4);
+   g.style.visibility=weight<.006?'hidden':'visible';
+   const raw=clamp(p-(c-.5));
+   const q=clamp(raw);
+   // Entire world rotates slowly as the viewer's camera moves on an orbital rail.
+   const yaw=mix(-24,22,q),pitch=mix(9,-7,q),drift=mix(1,-2,q);
+   g.style.transform=`translate3d(${drift}vw,${mix(1,-2,q)}vh,0) rotateY(${yaw}deg) rotateX(${pitch}deg) scale(${mix(.86,1.18,q)})`;
+   const card=g.querySelector('.showcase-card:not(.card-mini)');
+   if(card){
+     const baseX=mobile?0:(i%2===0?11:-11);
+     const baseY=mobile?-39:-50;
+     card.style.transform=`translate3d(calc(-50% + ${baseX}vw),${baseY}%,${mix(-70,110,q)}px) rotateY(${mix(-22,19,q)}deg) rotateZ(${mix(-5,4,q)}deg) scale(${mix(.87,1.09,q)})`;
+   }
+   const child=g.querySelector('.card-mini');
+   if(child){child.style.transform=`translate3d(calc(-50% + ${mobile?31:27}vw),-5%,${mix(-170,75,q)}px) rotateY(${mix(-30,20,q)}deg) rotateZ(${mix(11,-8,q)}deg) scale(${mix(.8,1,q)})`}
+   g.querySelectorAll('.letter-glyph,.fruit,.number-cube,.play-shape').forEach((obj,j)=>{
+     obj.style.translate=`${Math.sin(p*3+j*1.8)*7}px ${Math.cos(p*2.5+j*2.1)*11}px`;
+   });
+ }
+ document.querySelectorAll('.copy').forEach((node,i)=>{
+   // Fade copy in at the beginning of each new world, then out as orbit departs.
+   const alpha=i===0?clamp(1-smooth(p/.85)) : smooth((p-(i-.76))/.45)*(1-smooth((p-(i+.14))/.72));
+   node.style.opacity='1';
+   node.style.transform=i===5 || reduce ? '' : 'translate3d(0,'+((1-alpha)*18)+'px,0)';
+ });
+ document.querySelectorAll('.cloud').forEach((el,i)=>el.style.transform=`translate3d(${Math.sin(p*1.3+i*2)*20}px,${Math.cos(p*1.05+i)*32}px,${i%2?60:-50}px)`);
+}
+function tick(){raf=0;stage=reduce?targetStage:mix(stage,targetStage,.13);draw(stage);if(Math.abs(stage-targetStage)>.0004)raf=requestAnimationFrame(tick)}
+window.addEventListener('scroll',requestUpdate,{passive:true});window.addEventListener('resize',measure,{passive:true});
+window.addEventListener('load',measure,{once:true});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure).catch(()=>{});
+measure();
+})();
+
+</script>
 </body>
 </html>
