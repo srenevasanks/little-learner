@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1428">
+<meta name="description" content="Explore Little Learner in an interactive 3D scroll adventure from TinyFang Studios.">
+<title>Little Learner — The Journey | TinyFang Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#journey">Skip to experience</a>
+<div id="progress-bar" aria-hidden="true"></div>
+<header class="site-head">
+<a class="brand" href="../" aria-label="TinyFang Studios"><span class="brand-cube" aria-hidden="true">TF</span><span>TinyFang <strong>Studios</strong></span></a>
+<nav aria-label="Site navigation">
+<a href="#letters">Letters</a><a href="#words">Words</a><a href="#maths">Maths</a><a href="#explore">Explore</a>
+<a class="head-cta" href="#finale">The App <span aria-hidden="true">↗</span></a>
+</nav>
+</header>
+<div id="render-layer" aria-hidden="true"><canvas id="scene-canvas"></canvas><div id="fog"></div></div>
+<div class="visual-fallback" aria-hidden="true"><div class="fallback-phone"><div class="fallback-screen"><b>Little Learner</b><div class="fallback-grid"><span>A அ</span><span>🍎</span><span>1+2</span><span>★ ●</span></div></div></div></div>
+<aside class="chapter-progress" aria-label="Journey chapters">
+<a href="#intro" aria-label="Introduction"><span></span></a>
+<a href="#letters" aria-label="Letters"><span></span></a>
+<a href="#words" aria-label="Words"><span></span></a>
+<a href="#maths" aria-label="Maths"><span></span></a>
+<a href="#explore" aria-label="Explore and Play"><span></span></a>
+<a href="#finale" aria-label="Little Learner"><span></span></a>
+</aside>
+<main id="journey">
+<section class="chapter chapter-intro" id="intro" data-chapter="0">
+<div class="chapter-content hero-content">
+<div class="kicker"><span class="sparkle" aria-hidden="true">✧</span> A WORLD OF LITTLE DISCOVERIES</div>
+<h1>Every little scroll<br>unlocks a <em>new world.</em></h1>
+<p>Meet <strong>Little Learner</strong>, a playful offline learning experience for curious young minds.</p>
+<div class="mini-tags"><span>23 languages</span><span>Made for little learners</span><span>Offline by design</span></div>
+</div>
+<div class="scroll-cue">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></div>
+</section>
+<section class="chapter" id="letters" data-chapter="1">
+<div class="chapter-content left-panel">
+<p class="kicker">CHAPTER 01 · HELLO, LETTERS</p>
+<h2>The alphabet<br>comes <em>alive.</em></h2>
+<p>From <strong>A</strong> to <strong>அ</strong> and beyond. Discover letters across English and 22 Indian languages with friendly spoken learning.</p>
+<div class="chapter-index"><span>01</span><i></i> 04</div>
+</div>
+</section>
+<section class="chapter" id="words" data-chapter="2">
+<div class="chapter-content right-panel">
+<p class="kicker">CHAPTER 02 · A WORLD OF WORDS</p>
+<h2>A little word.<br><em>A big adventure.</em></h2>
+<p>Colorful discoveries await: animals, fruits, vehicles, nature and everyday things to explore.</p>
+<div class="chapter-index"><span>02</span><i></i> 04</div>
+</div>
+</section>
+<section class="chapter" id="maths" data-chapter="3">
+<div class="chapter-content left-panel">
+<p class="kicker">CHAPTER 03 · NUMBERS ARE FUN</p>
+<h2>Count the<br><em>possibilities.</em></h2>
+<p>Numbers, counting, shapes and simple maths help tiny thinkers grow in confidence.</p>
+<div class="chapter-index"><span>03</span><i></i> 04</div>
+</div>
+</section>
+<section class="chapter" id="explore" data-chapter="4">
+<div class="chapter-content right-panel">
+<p class="kicker">CHAPTER 04 · CURIOUS BY NATURE</p>
+<h2>Tap, try,<br><em>discover.</em></h2>
+<p>Find the match, spot the pattern and explore through playful, child-friendly activities.</p>
+<div class="chapter-index"><span>04</span><i></i> 04</div>
+</div>
+</section>
+<section class="chapter chapter-finale" id="finale" data-chapter="5">
+<div class="chapter-content finale-content">
+<p class="kicker">ONE LITTLE APP. SO MANY FIRSTS.</p>
+<h2>Big learning.<br><em>Little hands.</em></h2>
+<p><strong>Little Learner</strong> by TinyFang Studios.</p>
+<div class="cta-row"><span class="coming-soon">Google Play release in preparation</span><a href="../privacy/" class="button-link">Privacy Policy ↗</a></div>
+<a href="mailto:tinyfangstudios.support@gmail.com" class="support-link">Need help? tinyfangstudios.support@gmail.com</a>
+</div>
+</section>
+</main>
+<footer class="site-foot"><span>© 2026 TinyFang Studios</span><span>Concept preview · Screens shown are illustrative until replaced with app captures.</span><div><a href="../">Current website</a><a href="../privacy/">Privacy</a><a href="mailto:tinyfangstudios.support@gmail.com">Support</a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" defer></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
