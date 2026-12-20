@@ -131,6 +131,33 @@ function ring(color,rad,x,y,z){
  const m=new THREE.Mesh(new THREE.TorusGeometry(rad,.10,12,66),new THREE.MeshStandardMaterial({color,emissive:color,emissiveIntensity:.2,metalness:.1,roughness:.4,transparent:true}));
  m.position.set(x,y,z);m.userData.originY=y;m.userData.phase=Math.random()*6;return m;
 }
+
+/* Real Little Learner captures are framed as spatial panels inside the learning worlds.
+   These are screenshots from the app, not reconstructed or invented UI. */
+function makeImagePanel(file,x,y,z,width,height,tilt=0){
+ const panel=new THREE.Group();
+ const border=new THREE.Mesh(
+   new THREE.PlaneGeometry(width+.16,height+.16),
+   new THREE.MeshStandardMaterial({color:0xfaf1da,roughness:.36,metalness:.12,side:THREE.DoubleSide})
+ );
+ border.position.z=-.018;panel.add(border);
+ const face=new THREE.Mesh(
+   new THREE.PlaneGeometry(width,height),
+   new THREE.MeshBasicMaterial({color:0xe7dfd2,side:THREE.DoubleSide,toneMapped:false})
+ );
+ face.position.z=.012;panel.add(face);
+ panel.position.set(x,y,z);
+ panel.rotation.y=tilt;
+ panel.userData.originY=y;
+ panel.userData.phase=x*1.7+z;
+ loader.load(file,tex=>{
+   tex.colorSpace=THREE.SRGBColorSpace;
+   tex.anisotropy=Math.min(renderer.capabilities.getMaxAnisotropy(),4);
+   face.material.map=tex;face.material.needsUpdate=true;
+ },undefined,()=>{});
+ return panel;
+}
+
 const letters=new THREE.Group();scene.add(letters);
 letters.add(makeCard("A","#ffd27b",-2.3,.9,0,1.32));
 letters.add(makeCard("அ","#f4a4cc",.8,1.55,-.6,1.02));
@@ -168,6 +195,20 @@ for(let i=0;i<7;i++){
  explore.add(o);
 }
 explore.add(ring(0xf4c5ec,1.4,0,0,-1.8));
+
+/* Original emulator screenshots: Home and seven learning screens.
+   Secondary promotional cards reuse Codex-created Little Learner artwork. */
+letters.add(makeImagePanel("screenshots/letters_english.png",.6,.1,1.13,2.32,4.13,-.04));
+letters.add(makeImagePanel("screenshots/letters_tamil.png",-2.05,-.5,-.62,1.35,2.4,.14));
+letters.add(makeImagePanel("assets/letters.png",2.2,1.48,-2.3,1.9,1.15,-.14));
+words.add(makeImagePanel("screenshots/words.png",.9,.05,1.15,2.4,4.27,-.07));
+words.add(makeImagePanel("assets/words.png",-2.1,1.05,-1.7,2.2,1.32,.18));
+maths.add(makeImagePanel("screenshots/maths.png",.6,.10,1.16,2.3,4.1,-.05));
+maths.add(makeImagePanel("screenshots/numbers.png",-2.15,-.5,-.7,1.3,2.31,.12));
+maths.add(makeImagePanel("assets/numbers_maths.png",2.15,1.32,-2.1,1.8,1.12,-.15));
+explore.add(makeImagePanel("screenshots/explore.png",.5,.05,1.14,2.39,4.25,-.08));
+explore.add(makeImagePanel("assets/explore_play.png",-2.05,1.17,-1.8,2.1,1.28,.16));
+
 const groups=[letters,words,maths,explore];
 groups.forEach(g=>g.traverse(o=>{
  if(o.isMesh){
@@ -261,8 +302,9 @@ function render(t){
   opacity(g,alphas[i]);
   g.rotation.y=Math.sin(frame*.22+i)*.08+(now-.45)*.25;
   g.rotation.z=Math.sin(frame*.16+i)*.035;
-  g.position.x=(i%2===0?(isMobile?0:.95):(isMobile?0:-.95));
-  g.scale.setScalar(1+pulse*.1);
+  g.position.x=isMobile?0:(i%2===0?2.05:-2.05);
+  g.position.y=isMobile?1.45:0;
+  g.scale.setScalar((isMobile?.62:1)*(1+pulse*.1));
   g.children.forEach((o,j)=>{
    if(o.userData.originY!==undefined)o.position.y=o.userData.originY+Math.sin(frame*(.7+(j%4)*.11)+o.userData.phase)*.09;
    if(o.geometry?.type==="BoxGeometry")o.rotation.y+=dt*.15;
